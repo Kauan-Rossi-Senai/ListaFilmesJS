@@ -1,0 +1,144 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --cor1: #f3ff87;
+    --cor2: rgb(240, 249, 166);
+    --cor3: rgb(249, 254, 211);
+    --font1: "Arvo", serif;
+    --font2: "Josefin Sans", sans-serif;
+    --font3: "Lobster Two", sans-serif;
+}
+
+header{
+    background-color: var(--cor1);
+    height: 15vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+header h1{
+    text-decoration: underline;
+    text-shadow: 2px 2px 3px white;
+}
+h1{
+    font-family: var(--font3);
+    font-size: 3em;
+}
+main{
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+.form-container{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+h3{
+    font-family: var(--font2);
+    font-size: 1.4em;
+
+}
+form{
+    display: flex;
+    align-items: end;
+    gap: 30px;
+}
+.input-container{
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: center;
+    align-items: flex-start;
+    width: 300px;
+}
+input, select{
+    width: 100%;
+    padding: 10px;
+    font-family: var(--font1);
+    outline: none;
+    border: none;
+    background-color: rgba(216, 216, 216, 0.674);
+    border-radius: 10px;
+    box-shadow: 1px 1px 4px black;
+}
+label{
+    font-family: var(--font2);
+    text-indent: 3px;
+    margin-bottom: 2px;
+}
+.button-container{
+    display: flex;
+    align-items: start;
+    justify-content: end;
+}
+button{
+    padding: 12px;
+    width: 50px;
+    border: none;
+    outline: none;
+    background-color: var(--cor2);
+    border-radius: 5px;
+    cursor: pointer;
+}
+button:hover{
+    filter: brightness(0.85);
+    transition-duration: 0.3s;
+}
+button:active{
+    filter: brightness(0.95);
+}
+.filmes-container{
+    display: flex;
+    justify-content: center;
+}
+.lista-filmes{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    width: 60%;
+}
+.filme{
+    width: 300px;
+    flex: 1 1 30%;
+    background-color: var(--cor3);
+    padding: 20px;
+    border-radius: 20px;
+    opacity: 0.7;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+h4{
+    font-family: var(--font2);
+    font-size: 1.1em;
+}
+h5{
+    font-family: monospace;
+    font-size: 1.3em;
+    color: red;
+    text-shadow: 1px 1px 0 black;
+}
+p{
+    margin-top: 20px;
+    text-decoration: underline;
+}
+.filme-buttons{
+    margin-top: 20px;
+    display: flex;
+    gap: 10px;
+}
+.check-button{
+    background-color: rgb(54, 189, 54);
+}
+.delete-button{
+    background-color: rgb(255, 81, 81);
+}
+.assistido{
+    text-decoration: none;
+    color: rgb(88, 88, 88);
+}

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de Filmes</title>
+    
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Arvo:ital,wght@0,400;0,700;1,400;1,700&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <h1><i class="fa-solid fa-film"></i> Catálogo de Filmes <i class="fa-solid fa-film"></i></h1>
+    </header>
+    <main>
+        <h1>Filmes</h1>
+        <div class="form-container">
+            <h3>Adicionar Filme</h3>
+            <form>
+                <div class="input-container">
+                    <input type="text" placeholder="Nome do filme..." id="input-filme" data-input>
+                    <label for="input-filme">Filme</label>
+                </div>
+                <div class="input-container">
+                    <select id="select-genero" data-select>
+                        <option value="Ficção">Ficção</option>
+                        <option value="Romance">Romance</option>
+                        <option value="Ação">Ação</option>
+                        <option value="Terror">Terror</option>
+                        <option value="Suspense">Suspense</option>
+                        <option value="Animação">Animação</option>
+                        <option value="Infantil">Infantil</option>
+                    </select>
+                    <label for="select-genero">Gênero</label>
+                </div>
+                <div class="button-container">
+                    <button class="form-button" data-button><i class="fa-solid fa-plus"></i></button>
+                </div>
+            </form>
+        </div>
+        <div class="filmes-container">
+            <ul class="lista-filmes" data-films-list>
+                
+            </ul>
+        </div>
+    </main>
+    
+    <script type="module" src="script.js"></script>
+</body>
+</html>
